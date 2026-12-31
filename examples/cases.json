@@ -1,0 +1,6 @@
+[
+  {"name": "staff", "from": "192.0.2.11", "to": "198.51.100.8", "protocol": "tcp", "port": 443, "expect": "allow"},
+  {"name": "quarantine", "from": "192.0.2.70", "to": "198.51.100.8", "protocol": "tcp", "port": 443, "expect": "deny"},
+  {"name": "other-port", "from": "192.0.2.11", "to": "198.51.100.8", "protocol": "tcp", "port": 80, "expect": "deny"},
+  {"name": "dns-v6", "from": "2001:db8:1::a", "to": "2001:db8:2::53", "protocol": "udp", "port": 53, "expect": "allow"}
+]

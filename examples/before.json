@@ -1,0 +1,5 @@
+[
+  {"id": "team-web", "from": "192.0.2.0/24", "to": "198.51.100.8/32", "protocol": "tcp", "ports": 443, "action": "allow"},
+  {"id": "hold-lab", "from": "192.0.2.64/28", "to": "198.51.100.8/32", "protocol": "tcp", "ports": 443, "action": "deny"},
+  {"id": "resolver", "from": "2001:db8:1::/64", "to": "2001:db8:2::53/128", "protocol": "udp", "ports": 53, "action": "allow"}
+]
