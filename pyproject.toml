@@ -1,0 +1,9 @@
+[project]
+name = "firewall-rehearsal"
+version = "1.0.0"
+description = "Test ordered firewall policies against local connection examples."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+packages = ["rehearsal"]

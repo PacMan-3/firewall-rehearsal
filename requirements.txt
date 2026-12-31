@@ -1,0 +1,1 @@
+# No third-party dependencies. Use Python 3.11 or newer.
