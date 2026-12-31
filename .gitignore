@@ -1,0 +1,15 @@
+/.env*
+/local/
+/reports/
+*.log
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.coverage
+.pytest_cache/
